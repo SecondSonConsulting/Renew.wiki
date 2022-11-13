@@ -1,4 +1,4 @@
-## How it works
+## How it Works
 
 Renew is meant to be run on regular intervals throughout the day. It was designed to be used with a LaunchAgent which runs every 30 minutes, and an example LaunchAgent is provided.
 
@@ -25,7 +25,7 @@ _A display sleep assertion means that an application has told the display not to
 
 **By default, Display sleep assertions from the following apps/processes are ignored: obs (Open Broadcast Studio), Amphetamine (a common app used to keep your system awake), caffeinate (a command line utility used in scripts to keep your system awake while things are processing.)**
 
-## User consent is always required prior to a restart
+## User Consent is Always Required Prior to a Restart
 
 Renew will never initiate a restart of a workstation without the user clicking the button to consent to it. Actions are taken dependent upon Swift Dialog exit codes, and exit code 3 is used to initiate a reboot (aka the Information Button). All other exit codes either immediately exit Renew.
 
