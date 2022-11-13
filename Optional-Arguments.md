@@ -5,36 +5,57 @@ Any optional argument has a default value associated with it. If an optional arg
 Keep in mind that [Swift Dialog](https://github.com/bartreardon/swiftDialog) uses MarkDown to display text formatting. You should be able to pass this markdown directly from your configuration file as shown in the examples below.
 
 # Message Text
-## Title \<string\>
+## Title
+**Type:**  \<string\>
+
+
 The Title of the Notification and Swift Dialog messages. See `--title` option of [Swift Dialog](https://github.com/)
 
 **Default value:** "Please Restart"
 
-## AggroMessage \<string\>
+## AggroMessage
+**Type:**  \<string\>
+
+
 
 **Default value:** "\*\*Please save your work and restart\*\*"
 
-## NormalMessage \<string\>
+## NormalMessage
+**Type:**  \<string\>
+
+
 
 **Default value:** "In order to keep your system healthy and secure it needs to be restarted.  \n\*\*Please save your work\*\* and restart as soon as possible.\n\nDeferrals remaining until required restart:  "
 
-## NotificationMessage \<string\>
+## NotificationMessage
+**Type:**  \<string\>
+
+
 
 **Default value:** "In order to keep your system healthy and secure it needs to be restarted.  \nPlease save your work and restart as soon as possible."
 
 # Button Text
 
-## DeferralButtonText \<string\>
+## DeferralButtonText
+**Type:**  \<string\>
+
+
 The text on the primary button which dismisses the Dialog window and processes a deferral
 
 **Default value:** "Not now, remind me later..."
 
-## NoDeferralsRemainingButtonText \<string\>
+## NoDeferralsRemainingButtonText
+**Type:**  \<string\>
+
+
 The text on the primary button when in aggressive mode and no deferrals remain.
 
 **Default value:** "No deferrals remaining"
 
-## RestartButtonText \<string\>
+## RestartButtonText
+**Type:**  \<string\>
+
+
 The text on the "info button" which the user clicks to initiate a restart.
 
 **Default value:** "OK, Restart Now I am Ready"
@@ -45,38 +66,59 @@ If an icon or image is chosen in the configuration file, and no value is set for
 
 Defining a DarkMode image or icon without also defining a normal mode is an invalid configuration and may have unexpected results.
 
-## NotificationIcon \<string\>
+## NotificationIcon
+**Type:**  \<string\>
+
+
 Path to an icon you would like included in the Notification Center message.
 Please note: Due to limitations on how macOS works, the prominent icon of a Notification Center message will always be the Dialog.app icon. See [Swift Dialog](https://github.com/bartreardon/swiftDialog) documentation for more details.
 
 **Default value:** ""
 
-## NotificationIconDarkMode \<string\>
+## NotificationIconDarkMode
+**Type:**  \<string\>
+
+
 Path to an icon you would like included in the Notification Center message if dark mode is enabled.
 
 **Default value:** ""
 
-## MessageIcon \<string\>
+## MessageIcon
+**Type:**  \<string\>
+
+
 Path to the icon which will be used for Renew Swift Dialog windows. This can be a locally stored file, an SF Symbol, an App Bundle, or a hosted file. See [Swift Dialog](https://github.com/) documentation for details.
 
 **Default value:** "SF=restart.circle color1=pink color2=blue"
 
-## MessageIconDarkMode \<string\>
+## MessageIconDarkMode
+**Type:**  \<string\>
+
+
 Path to the icon which will be used for Renew Swift Dialog windows if dark mode is enabled.
 
-## BannerImage \<string\>
+## BannerImage
+**Type:**  \<string\>
+
+
 Path to a file used with the `--bannerimage` SwiftDialog option.
 
 **Default value:** ""
 
-## BannerImageDarkMode \<string\>
+## BannerImageDarkMode
+**Type:**  \<string\>
+
+
 Path to a file used with the `--bannerimage` SwiftDialog option when Dark Mode is enabled.
 
 **Default value:** ""
 
 # Message Customization
 
-## AdditionalDialogOptions  \<string\>
+## AdditionalDialogOptions 
+**Type:**  \<string\>
+
+
 Any additional Swift Dialog options you wish to include can be provided here (such as `--ontop` `--width` `--height` `--messagefont` etc.) See [Swift Dialog](https://github.com/bartreardon/swiftDialog) documentation for options and formatting.
 
 For best results, do not pass options here which are provided as features of Renew (like `--icon` and `--title`)
@@ -85,7 +127,10 @@ For best results, do not pass options here which are provided as features of Ren
 
 # Additional Functionality
 
-## SecretQuitKey  \<string\>
+## SecretQuitKey 
+**Type:**  \<string\>
+
+
 By default, Swift Dialog can be quit using the CMD+Q option. This is undesirable for our purposes, and so a "secret quit key" is set by default and can be changed in the configuration file. 
 This must be a single character, and cannot be a capital letter or symbol requiring the shift key.
 
