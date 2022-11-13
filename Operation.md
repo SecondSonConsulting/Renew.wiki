@@ -4,13 +4,17 @@ Renew is meant to be run on regular intervals throughout the day. It was designe
 
 When Renew is run, it checks the current uptime of the macOS device against the configuration profile to determine if the uptime is out of compliance.
 
-## If a device is out of compliance for uptime
+Renew is designed to be MDM agnostic, and doesn't actually require an MDM server at all if you choose to manually install a configuration profile. 
+
+Renew runs independently, via Launch Agent, regardless of whether the device is online or checking into MDM/RMM to receive commands.
+
+## Thresholds and Behavior
 
 If the device has been restarted within the configured acceptable timeframe, the script exits quietly.
 
 If the device has an uptime which exceeds the configured uptime threshold, then they will be notified via the macOS Notification Center that they need to restart their computer as soon as they are able. If the device is within a Deferral timeframe, the user will not be notified again until that deferral timeframe has passed.
 
-If the user ignores the notifications beyhond the configured notification threshold, then a more prominent SwiftDialog window will appear informing the user that they have X deferrals remaining before they will be required to restart.
+If the user ignores the notifications beyond the configured notification threshold, then a more prominent SwiftDialog window will appear informing the user that they have X deferrals remaining before they will be required to restart.
 
 If the user ignores the deferral Swift Dialog windows beyond the threshold, Renew enters "Aggressive" mode and the user has no more deferral options and will be presented only with a button consenting to a restart.
 
