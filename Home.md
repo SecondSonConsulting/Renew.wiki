@@ -1,4 +1,4 @@
-NAME
+`NAME
 	/usr/local/Renew.sh
 
 SYNOPSIS
@@ -34,3 +34,4 @@ EXIT CODES
 	4						Invalid arguments given at command line
 	*						Other undefined exit codes are most likely passed from SwiftDialog exiting improperly
 
+`
