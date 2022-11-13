@@ -1,4 +1,3 @@
-# Required Arguments
 ## MaximumDeferrals \<integer\>
 This is the maximum number of deferrals a user receives before Renew enters "Aggressive" mode.
 Please note that "Notifications" count toward the MaxmimumDeferrals amount even though the user does not interact with them.
