@@ -16,11 +16,11 @@ OPTIONS
 	--dry-run				Disables the restart/quit functionality of the "Restart" button for testing purposes.
   				  			Also ignores active deferral count and sets uptime to ensure an event is triggered.
 
-	--force-aggro			Aggressive mode will be executed regardless of deferrals or uptime.
+	--force-aggro				Aggressive mode will be executed regardless of deferrals or uptime.
 
-	--force-normal			Normal mode will be executed regardless of deferrals or uptime.
+	--force-normal				Normal mode will be executed regardless of deferrals or uptime.
 
-	--force-notification	Notification mode will be executed regardless of deferrals or uptime.
+	--force-notification			Notification mode will be executed regardless of deferrals or uptime.
 
 	--version				Print the version of Renew and Dialog and exit.
 	
