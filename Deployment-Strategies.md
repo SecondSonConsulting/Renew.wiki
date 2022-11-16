@@ -40,15 +40,16 @@ This option set would result in users getting two Notification Center events and
 <key>RequiredArguments</key>
 <dict>
 	<key>MaximumDeferrals</key>
-	<integer>6</integer>
-	<key>UptimeThreshold</key>
-	<integer>0</integer>
-	<key>NotificationThreshold</key>
 	<integer>2</integer>
+	<key>UptimeThreshold</key>
+	<integer>14</integer>
+	<key>NotificationThreshold</key>
+	<integer>1</integer>
 	<key>DeferralDuration</key>
-	<integer>0</integer>
+	<integer>2</integer>
 </dict>
 ```
+This option set is an example of strict settings which would probably result in a poor user experience. Once a device with this configuration has an uptime of 14+ days, the user will receive 1 Notification Center event, followed by 1 Normal Mode event 2 hours later, followed by Aggressive Mode 2 hours after that.
 
 # Configuring OptionalArguments
 You can pass any command supported by [SwiftDialog](https://github.com/bartreardon/swiftDialog) by either settings the key provided by Renew or by including them in an "Additional Options" key. 
@@ -95,3 +96,33 @@ This is an example of how layer the various options to get a desired effect. In 
 Because I want to pass the font size option to both Normal and Aggressive mode windows, but I want to pass the font color option only to Aggressive mode, I have to repeat the `--messagefont size=15` argument in both keys.
 
 This is because `dialog --messagefont size=15 --messagefont color=red` is not a supported manner to pass arguments to SwiftDialog.
+
+# Combining Optional and Required Arguments to Fit Your Needs
+## "You Wouldn't Like Me When I'm Angry" Style
+```
+<key>RequiredArguments</key>
+<dict>
+	<key>MaximumDeferrals</key>
+	<integer>6</integer>
+	<key>UptimeThreshold</key>
+	<integer>14</integer>
+	<key>NotificationThreshold</key>
+	<integer>4</integer>
+	<key>DeferralDuration</key>
+	<integer>8</integer>
+</dict>
+<key>OptionalArguments</key>
+<dict>
+	<key>AdditionalDialogOptions</key>
+	<string>--ontop</string>
+	<key>AdditionalNormalOptions</key>
+	<string>--moveable --width 300 --height 400 --messagefont size=15 --position topright --ontop --messagealignment centre </string>
+	<key>AdditionalAggressiveOptions</key>
+	<string>--messagefont size=15,color=red --blurscreen</string>
+</dict>
+```
+In this example, a device that is has an uptime past 14+ days would begin getting Notification Center events every 8 hours. The user would get 4 of these events, and then 2 Normal Mode events with a neat and tidy window off to the side. The Normal Mode window can be moved. If the device still hasn't rebooted 8 hours after the 2nd Normal Mode event, it will go Hulk..err... Aggressive Mode and have a large window with a blurred background and no option but to click the "Restart Now" button.
+
+_Note: Clicking the "Restart Now" button does not immediately force restart the computer. It initiates the Restart sequence the same as if a user clicked the option from the Apple menu. There is a 30 second timer countdown window which can be cancelled, but if a Restart is selected then applications with autosave would autosave and applications that require user action to save documents would pause the restart sequence and allow users to save their work._
+
+_This also means that a user can click "Restart Now" and choose not to let the restart happen, in which case they'll get another Aggressive Mode event 30 minutes later (assuming you use the standard LaunchAgent.)_
