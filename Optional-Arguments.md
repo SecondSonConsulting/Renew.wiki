@@ -30,9 +30,16 @@ The Title of the Notification and Swift Dialog messages. See `--title` option of
 ## NotificationMessage
 **Type:**  \<string\>
 
-
+The text you want to display in the main body of a Notification Center event.
 
 **Default value:** "In order to keep your system healthy and secure it needs to be restarted.  \nPlease save your work and restart as soon as possible."
+
+## NotificationSubtitle
+**Type:**  \<string\>
+
+The text you want to display in the sub-title area of a Notification Center event.
+
+**Default value:** ""
 
 # Button Text
 
@@ -122,6 +129,30 @@ Path to a file used with the `--bannerimage` SwiftDialog option when Dark Mode i
 Any additional Swift Dialog options you wish to include can be provided here (such as `--ontop` `--width` `--height` `--messagefont` etc.) See [Swift Dialog](https://github.com/bartreardon/swiftDialog) documentation for options and formatting.
 
 For best results, do not pass options here which are provided as features of Renew (like `--icon` and `--title`)
+
+**Default value:** ""
+
+## AdditionalNormalOptions 
+**Type:**  \<string\>
+
+Any additional Swift Dialog options which you want **only** to apply to Normal Mode dialog windows.
+
+For best results, do not pass options here which are provided as features of Renew (like `--icon` and `--title`)
+
+Do not pass options which are also passed via _AdditionalDialogOptions_, this is considered an invalid configuration.
+
+**Default value:** ""
+
+## AdditionalNotificationOptions 
+**Type:**  \<string\>
+
+Any additional Swift Dialog options which you want **only** to apply to Notification Center events.
+
+For best results, do not pass options here which are provided as features of Renew (like `--icon` and `--title`)
+
+Do not pass options which are also passed via _AdditionalDialogOptions_, this is considered an invalid configuration.
+
+**This key exists for future-proofing any new SwiftDialog features which may come along, however at this time all `--notification` options are configurable via their own individual keys: _NotificationIcon_ _NotificationMessage_ _NotificationSubtitle_ _Title_**
 
 **Default value:** ""
 
