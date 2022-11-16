@@ -7,8 +7,6 @@
 
 [Optional Arguments](https://github.com/SecondSonConsulting/Renew/wiki/OptionalArguments)
 
-[Installation Details](https://github.com/SecondSonConsulting/Renew/wiki/Installation-Details)
-
 #### How it Works
 
 [Installation Details](https://github.com/SecondSonConsulting/Renew/wiki/Installation-Details)
