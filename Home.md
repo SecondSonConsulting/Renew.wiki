@@ -5,6 +5,6 @@
 3. Deploy a config file. A default configuration file is provided to get you started testing. [Example Configurations](https://github.com/SecondSonConsulting/Renew/tree/main/Example%20Configuration%20Profiles)
 
 ## Additional Recommended Steps
-1. Apply an MDM profile to enforce banner style notifications for Swift Dialog. ###INSTRUCTIONS NEEDED###
+1. Apply an MDM profile to enforce banner style notifications for Swift Dialog Bundle Identifier: `au.bartreardon.dialog`
 2. Use the [`OptionalArguments`](https://github.com/SecondSonConsulting/Renew/wiki/OptionalArguments) profile keys to make Renew look and function right for your environment.
 3. For macOS Ventura+ compatibility, create a BackgroundItems MDM profile and enforce the LaunchAgent Label ID: `com.secondsonconsulting.renew`
