@@ -132,6 +132,17 @@ For best results, do not pass options here which are provided as features of Ren
 
 **Default value:** ""
 
+## AdditionalAggressiveOptions 
+**Type:**  \<string\>
+
+Any additional Swift Dialog options which you want **only** to apply to Aggressive Mode dialog windows.
+
+For best results, do not pass options here which are provided as features of Renew (like `--icon` and `--title`)
+
+Do not pass options which are also passed via _AdditionalDialogOptions_, this is considered an invalid configuration.
+
+**Default value:** ""
+
 ## AdditionalNormalOptions 
 **Type:**  \<string\>
 
