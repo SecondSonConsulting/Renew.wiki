@@ -25,7 +25,9 @@ Example: If a device is powered on October 1st, and the UptimeThreshold is set t
 The number of times the user will get a macOS Notification Center event prior to the full Swift Dialog experience.
 Example: If a device is is past the uptime threshold and not within a deferral timeframe, they will be first notified via a notification center event. Renew processes this as a deferral, and exits after sending the notification.
 
-**Note:** This feature requires SwiftDialog 2.0 or greater. If you wish to run without the Notification Center feature, you can set this value to 0.
+A value of `-1` sets the Notification Threshold to infinite. Use this if you never want your user to get a Normal Mode dialog event. This is also supported to use in combination with the `Deadline` Optional Argument.
+
+**Note:** This feature requires SwiftDialog 2.0 or greater.
 
 **Recommended Value:** 2
 ## DeferralDuration
