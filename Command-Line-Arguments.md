@@ -25,3 +25,6 @@ This argument will force a SwiftDialog Notification Center event regardless of t
 
 ## --dry-run
 Disables the restart/quit functionality of the "Restart" button for testing purposes. Also ignores active deferral count and sets uptime to ensure an event is triggered.
+
+## --defer5 | --defer10
+Executes a deferral and exits, setting the "Defer until" date 5 or 10 minutes into the future.
