@@ -2,7 +2,7 @@ There are many ways to configure Renew to behave right for your environment. Thi
 
 Please see the [Required Arguments](https://github.com/SecondSonConsulting/Renew/wiki/RequiredArguments) and [Optional Arguments](https://github.com/SecondSonConsulting/Renew/wiki/OptionalArguments) pages for details on all available keys and what they do.
 
-# Configuring RequiredArguments
+# Configuring Required Arguments
 
 ## Friendly Style
 ```
@@ -53,7 +53,7 @@ This option set would result in users getting two Notification Center events and
 ```
 This option set is an example of strict settings which would probably result in a poor user experience. Once a device with this configuration has an uptime of 14+ days, the user will receive 1 Notification Center event, followed by 1 Normal Mode event 2 hours later, followed by Aggressive Mode 2 hours after that.
 
-# Configuring OptionalArguments
+# Configuring Optional Arguments
 You can pass any command supported by [SwiftDialog](https://github.com/bartreardon/swiftDialog) by either settings the key provided by Renew or by including them in an "Additional Options" key. 
 
 See [this page](https://github.com/SecondSonConsulting/Renew/wiki/OptionalArguments) for specific details on what keys are available, or review the examples below.
