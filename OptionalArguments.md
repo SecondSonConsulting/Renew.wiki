@@ -67,6 +67,13 @@ The text on the "info button" which the user clicks to initiate a restart.
 
 **Default value:** "OK, Restart Now I am Ready"
 
+## ShowDeferralCount
+**Type:** \<boolean\>
+
+If true, an additional line of text is added in Normal Mode indicating how many deferrals are remaining.
+
+**Default value:** false
+
 # Icons and Images
 ## A note about DarkMode
 If an icon or image is chosen in the configuration file, and no value is set for the "DarkMode" key of that item, then the normal icon image will be used for both light and dark mode.
