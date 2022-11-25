@@ -176,6 +176,13 @@ Do not pass options which are also passed via _AdditionalDialogOptions_, this is
 
 # Additional Functionality
 
+## Deadline
+**Type:** \<integer\>
+
+This key will set a Deadline for uptime (in days) such that when a device has been online for this many days they will receive the Aggressive Mode experience regardless of any remaining deferrals. See the [deployment strategies](https://github.com/SecondSonConsulting/Renew/wiki/Deployment-Strategies#deadline-mode) section for suggestions on how to implement this.
+
+**Default value:** ""
+
 ## SecretQuitKey 
 **Type:**  \<string\>
 
