@@ -35,7 +35,7 @@ This option set would limit renew to only ever use the macOS Notification Center
 	<integer>6</integer>
 </dict>
 ```
-This option set would result in users getting two Notification Center events and then four Normal Mode events before then entering Aggressive Mode (Notification events and Normal Mode events both add towards the Maximum Deferrals which is set to 6.) Users would be notified once their computer has been online for 10+ days, and Renew events would trigger ever 6 calendar hours.
+This option set would result in users getting two Notification Center events and then four Normal Mode events before then entering Aggressive Mode (Notification events and Normal Mode events both add towards the Maximum Deferrals which is set to 6.) Users would be notified once their computer has been online for 10+ days, and Renew events would trigger every 6 calendar hours.
 
 ## Strict Style
 ```
