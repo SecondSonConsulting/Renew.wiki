@@ -103,7 +103,7 @@ Path to an icon you would like included in the Notification Center message if da
 
 Path to the icon which will be used for Renew Swift Dialog windows. This can be a locally stored file, an SF Symbol, an App Bundle, or a hosted file. See [Swift Dialog](https://github.com/) documentation for details.
 
-_Note that SwiftDialog allows for a value of `none` to be passed to remove the icon altogether. You can use `none` in your Renew configuration file to pass this option_dial
+_Note that SwiftDialog allows for a value of `none` to be passed to remove the icon altogether. You can use `none` in your Renew configuration file to pass this option_
 
 **Default value:** "SF=restart.circle color1=pink color2=blue"
 
