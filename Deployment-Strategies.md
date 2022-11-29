@@ -115,7 +115,7 @@ This is because `dialog --messagefont size=15 --messagefont color=red` is not a 
 <key>OptionalArguments</key>
 <dict>
     <key>Deadline</key>
-    <integer>30</key>
+    <integer>30</integer>
 </dict>
 ```
 In this example we have disabled the Maximum Deferral count and set the optional `Deadline` key. Once this device has an uptime of greater than 27 days the user will receive 2 Notification Center events at least 8 hours apart. Then they will receive a normal mode dialog event every 8 hours until their uptime reaches 30 days+. Once the device has an uptime of over 30 days (and the current deferral duration has elapsed) the user will get an Aggressive Mode dialog event.
