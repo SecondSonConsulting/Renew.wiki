@@ -15,4 +15,4 @@
 
 [Language Support](https://github.com/SecondSonConsulting/Renew/wiki/Language-Support)
 
-[Command Line Arguments](https://github.com/SecondSonConsulting/Renew/wiki/Command-Line-Arguments)
+[Command Line Arguments for Testing](https://github.com/SecondSonConsulting/Renew/wiki/Command-Line-Arguments)
