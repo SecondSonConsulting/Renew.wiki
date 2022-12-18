@@ -183,6 +183,8 @@ Do not pass options which are also passed via _AdditionalDialogOptions_, this is
 
 This key will set a Deadline for uptime (in days) such that when a device has been online for this many days they will receive the Aggressive Mode experience regardless of any remaining deferrals. See the [deployment strategies](https://github.com/SecondSonConsulting/Renew/wiki/Deployment-Strategies#deadline-mode) section for suggestions on how to implement this.
 
+**Minimum Value:** 0 can be used for testing (see caveat)
+**Maximum Value:** 999
 **Caveats:**
 - `Deadline` must be an equal or greater value than your `UptimeThreshold` or you will get unpredictable results.
 - If you have a `Deadline` value set and your `MaximumDeferrals` and `NotificationThreshold` are set to `0`, you will not be able to use `--force-normal` command for testing (because your configuration doesn't ever allow for a normal mode experience.)
