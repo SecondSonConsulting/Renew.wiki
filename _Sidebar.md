@@ -16,3 +16,5 @@
 [Language Support](https://github.com/SecondSonConsulting/Renew/wiki/Language-Support)
 
 [Command Line Arguments for Testing](https://github.com/SecondSonConsulting/Renew/wiki/Command-Line-Arguments)
+
+[How to Review Status](https://github.com/SecondSonConsulting/Renew/wiki/How-to-Review-Status)
