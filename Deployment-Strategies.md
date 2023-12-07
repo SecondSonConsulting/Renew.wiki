@@ -2,6 +2,8 @@ There are many ways to configure Renew to behave right for your environment. Thi
 
 Please see the [Required Arguments](https://github.com/SecondSonConsulting/Renew/wiki/RequiredArguments) and [Optional Arguments](https://github.com/SecondSonConsulting/Renew/wiki/OptionalArguments) pages for details on all available keys and what they do.
 
+Jamf users can find the JSON schema in this repository: https://github.com/Jamf-Custom-Profile-Schemas/ProfileManifestsMirror
+
 # Configuring Required Arguments
 
 ## Friendly Style
