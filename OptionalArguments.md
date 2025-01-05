@@ -201,3 +201,18 @@ This must be a single character, and cannot be a capital letter or symbol requir
 **To quit a Renew message without being required to restart, use CMD+] or CMD + your Secret Quit Key.**
 
 **Default value:** "]"
+
+## IgnoreAssertions (v1.2 and newer)
+**Type:**  \<array\>
+
+Use this array to list additional applications which you want to ignore in regard to Display Sleep Assertions. Use `pmset -g` to see what Display Sleep Assertions are in place for a device and use the name of the application as found by that command.
+
+**Default value:** Renew will ignore `obs` `caffeinate` and `Amphetamine` in addition to any options configured here.
+
+## NotificationActionEnabled (v1.2 and newer)
+**Type:**  \<boolean\>
+
+
+By default, clicking the body of a Swift Dialog notification center event will initiate a Restart sequence. To disable this behavior, set to `false`.
+
+**Default value:** `true`
