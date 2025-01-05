@@ -1,3 +1,5 @@
+Use `/usr/local/Renew.sh --help` to get a description of all command line arguments available
+
 ```
 NAME
 	/usr/local/Renew.sh
