@@ -1,3 +1,15 @@
+### Table of Contents
+
+[Message Text](#Message-Text)
+
+[Button Text](#Button-Text)
+
+[Icons and Images](#Icons-and-Images)
+
+[Message Customization](#Message-Customization)
+
+[Additional Functionality](#Additional-Functionality)
+
 ## Default Values
 Any optional argument has a default value associated with it. If an optional argument is not included in the configuration file then the default value is used.
 
