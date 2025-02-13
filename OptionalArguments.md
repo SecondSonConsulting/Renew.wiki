@@ -202,14 +202,14 @@ This must be a single character, and cannot be a capital letter or symbol requir
 
 **Default value:** "]"
 
-## IgnoreAssertions (v1.2 and newer)
+## IgnoreAssertions
 **Type:**  \<array\>
 
 Use this array to list additional applications which you want to ignore in regard to Display Sleep Assertions. Use `pmset -g` to see what Display Sleep Assertions are in place for a device and use the name of the application as found by that command.
 
 **Default value:** Renew will ignore `obs` `caffeinate` and `Amphetamine` in addition to any options configured here.
 
-## NotificationActionEnabled (v1.2 and newer)
+## NotificationActionEnabled
 **Type:**  \<boolean\>
 
 
