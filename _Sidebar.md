@@ -7,6 +7,8 @@
 
 [Optional Arguments](https://github.com/SecondSonConsulting/Renew/wiki/OptionalArguments)
 
+[Incompatible swiftDialog Options](https://github.com/SecondSonConsulting/Renew/wiki/Incompatible-SwiftDialog-Options)
+
 #### How it Works
 
 [Installation Details](https://github.com/SecondSonConsulting/Renew/wiki/Installation-Details)
