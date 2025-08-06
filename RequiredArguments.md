@@ -5,7 +5,7 @@
 This is the maximum number of deferrals a user receives before Renew enters "Aggressive" mode.
 Please note that "Notifications" count toward the MaxmimumDeferrals amount even though the user does not interact with them.
 
-Setting this to a value of `-1` disables deferrals. Use this in combination with the `Deadline` optional argument or if you never want your user to get an Aggressive Mode message.
+Setting this to a value of `-1` disables Maximum deferrals. Use this in combination with the `Deadline` optional argument or if you never want your user to get an Aggressive Mode message.
 
 **Recommended Value:** 4
 
