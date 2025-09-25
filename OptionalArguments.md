@@ -1,5 +1,7 @@
 ### Table of Contents
 
+[Messaging Tokens](#Messaging-Tokens)
+
 [Message Text](#Message-Text)
 
 [Button Text](#Button-Text)
@@ -15,6 +17,14 @@ Any optional argument has a default value associated with it. If an optional arg
 
 ## SwiftDialog uses Markdown
 Keep in mind that [Swift Dialog](https://github.com/bartreardon/swiftDialog) uses MarkDown to display text formatting. You should be able to pass this markdown directly from your configuration file as shown in the examples below.
+
+# Messaging Tokens
+For any swiftDialog message, admins can insert the following "tokens" which will be swapped out dynamically when Renew runs:
+- `{uptime}` -> The number of days since the computer has been started
+- `{deferralcount}` -> The number of times Renew has already notified the user
+- `{deferralsremaining}` -> The remaining number of deferrals before Aggressive Mode is enacted
+
+These tokens will be swapped for any preference key that displays messaging, including titles, messages, and buttons for all run types.
 
 # Message Text
 ## Title
