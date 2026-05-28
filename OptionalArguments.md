@@ -238,3 +238,14 @@ Use this array to list additional applications which you want to ignore in regar
 By default, clicking the body of a Swift Dialog notification center event will initiate a Restart sequence. To disable this behavior, set to `false`.
 
 **Default value:** `true`
+
+## NotificationStyle
+**Type:** \<string\>
+
+Requires Renew v.1.6 or newer
+
+With macOS 26.4, Apple removed the ability to have custom icons appear in Notification Center events. The default icon of the app providing the Notification will always be used.
+
+Dialog 3.1 introduced "Pseudo Notifications" to address this. These do not use the Notification Center, and are instead a window drawn by SwiftDialog to approximate the user experienc of a Notification.
+
+Renew uses `pseudo-alert` as it's default Notification style if Dialog 3.1 or newer is installed. Older versions of Dialog will not use any `--style` option. Use this option to change the default to another legal value: `banner`,`alert`, or `pseudo-banner`.
