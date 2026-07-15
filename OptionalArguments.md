@@ -26,6 +26,23 @@ For any swiftDialog message, admins can insert the following "tokens" which will
 
 These tokens will be swapped for any preference key that displays messaging, including titles, messages, and buttons for all run types.
 
+# Notification Style
+Versions: Renew 2.0+ and Dialog 3.1+
+**Type:** \<string\>
+Values:
+
+`pseudo-banner` (default)
+
+`psdueo-alert`
+
+`alert`
+
+`banner`
+
+See [swiftDialog documentation for details on how these work](https://swiftdialog.app/advanced/notifications/#pseudo-notifications)
+
+Renew will use a `pseudo-banner` style alert by default, to preserve the swiftDialog custom icon in Notification Center which stopped working in macOS 26.4. Use this key to set another behavior for Renew.
+
 # Message Text
 ## Title
 **Type:**  \<string\>
